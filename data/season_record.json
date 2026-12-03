@@ -1,25 +1,25 @@
 {
   "cumulative": {
     "all_spreads": {
-      "wins": 65,
-      "losses": 77,
-      "pushes": 5,
-      "win_pct": 45.775
+      "wins": 72,
+      "losses": 83,
+      "pushes": 8,
+      "win_pct": 46.452
     },
     "above_median": {
-      "wins": 29,
-      "losses": 35,
-      "pushes": 3,
-      "win_pct": 45.312
+      "wins": 33,
+      "losses": 38,
+      "pushes": 6,
+      "win_pct": 46.479
     },
     "top_5": {
-      "wins": 22,
-      "losses": 26,
-      "pushes": 2,
-      "win_pct": 45.833
+      "wins": 24,
+      "losses": 28,
+      "pushes": 3,
+      "win_pct": 46.154
     }
   },
-  "rolling_median_cf": 1.86,
+  "rolling_median_cf": 2.04,
   "weeks": {
     "2": {
       "games": [
@@ -1382,6 +1382,154 @@
           "top_5": false,
           "away_team": "Ravens",
           "home_team": "Panthers"
+        }
+      ]
+    },
+    "13": {
+      "games": [
+        {
+          "pick": "Patriots +1.5",
+          "confidence_factor": 7.4,
+          "result": "win",
+          "above_median": true,
+          "top_5": true,
+          "away_team": "Patriots",
+          "home_team": "Chargers"
+        },
+        {
+          "pick": "Lions +2.5",
+          "confidence_factor": 5.8,
+          "result": "loss",
+          "above_median": true,
+          "top_5": true,
+          "away_team": "Bears",
+          "home_team": "Lions"
+        },
+        {
+          "pick": "Cardinals +7.5",
+          "confidence_factor": 5.34,
+          "result": "loss",
+          "above_median": true,
+          "top_5": true,
+          "away_team": "Commanders",
+          "home_team": "Cardinals"
+        },
+        {
+          "pick": "Rams -2.5",
+          "confidence_factor": 4.56,
+          "result": "win",
+          "above_median": true,
+          "top_5": true,
+          "away_team": "Packers",
+          "home_team": "Rams"
+        },
+        {
+          "pick": "Chiefs +3.0",
+          "confidence_factor": 4.17,
+          "result": "push",
+          "above_median": true,
+          "top_5": true,
+          "away_team": "Chiefs",
+          "home_team": "Bills"
+        },
+        {
+          "pick": "Colts +6.5",
+          "confidence_factor": 3.93,
+          "result": "win",
+          "above_median": true,
+          "top_5": false,
+          "away_team": "Giants",
+          "home_team": "Colts"
+        },
+        {
+          "pick": "Dolphins +3.5",
+          "confidence_factor": 3.09,
+          "result": "loss",
+          "above_median": true,
+          "top_5": false,
+          "away_team": "Jets",
+          "home_team": "Dolphins"
+        },
+        {
+          "pick": "Saints +10.0",
+          "confidence_factor": 3.05,
+          "result": "push",
+          "above_median": true,
+          "top_5": false,
+          "away_team": "Saints",
+          "home_team": "Bengals"
+        },
+        {
+          "pick": "49ers -3.0",
+          "confidence_factor": 3.0,
+          "result": "push",
+          "above_median": true,
+          "top_5": false,
+          "away_team": "Seahawks",
+          "home_team": "49ers"
+        },
+        {
+          "pick": "Steelers +3.0",
+          "confidence_factor": 2.04,
+          "result": "win",
+          "above_median": true,
+          "top_5": false,
+          "away_team": "Broncos",
+          "home_team": "Steelers"
+        },
+        {
+          "pick": "Falcons +7.0",
+          "confidence_factor": 1.82,
+          "result": "loss",
+          "above_median": false,
+          "top_5": false,
+          "away_team": "Falcons",
+          "home_team": "Vikings"
+        },
+        {
+          "pick": "Ravens +6.5",
+          "confidence_factor": 1.79,
+          "result": "win",
+          "above_median": false,
+          "top_5": false,
+          "away_team": "Ravens",
+          "home_team": "Texans"
+        },
+        {
+          "pick": "Titans +14.5",
+          "confidence_factor": 1.52,
+          "result": "loss",
+          "above_median": false,
+          "top_5": false,
+          "away_team": "Titans",
+          "home_team": "Jaguars"
+        },
+        {
+          "pick": "Browns -4.5",
+          "confidence_factor": 0.47,
+          "result": "loss",
+          "above_median": false,
+          "top_5": false,
+          "away_team": "Raiders",
+          "home_team": "Browns"
+        },
+        {
+          "pick": "Panthers +3.0",
+          "confidence_factor": 0.36,
+          "result": "win",
+          "above_median": false,
+          "top_5": false,
+          "away_team": "Panthers",
+          "home_team": "Buccaneers"
+        },
+        {
+          "pick": "Eagles +8.5",
+          "confidence_factor": 0.34,
+          "result": "win",
+          "above_median": false,
+          "top_5": false,
+          "away_team": "Eagles",
+          "home_team": "Cowboys"
         }
       ]
     }
